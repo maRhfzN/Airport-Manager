@@ -1,4 +1,4 @@
-Airport_Manager
+Airport Manager
 Proje Hakkında
 Bu proje, başlangıçta TEKNOFEST Havaalanı Optimizasyon Yarışması kapsamında geliştirilmek üzere planlanmıştır. Ancak zaman içerisinde yarışmanın kapsamı dışına çıkarak daha geniş bir havaalanı yönetim ve optimizasyon projesine dönüştürülmesi hedeflenmiştir.
 
