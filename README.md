@@ -12,8 +12,11 @@ Uzun vadede hedef, gerçek bir havaalanının operasyonel süreçlerini ve anlı
 ## Dokümanlar
 
 | Dosya | İçerik |
+
 | [docs/01-variables-and-classes.md](docs/01-variables-and-classes.md) | Paketler, sınıflar, alanlar ve metotlar, her biri açıklamalı |
+
 | [docs/02-algorithm-plan.md](docs/02-algorithm-plan.md) | Modüllere bölünmüş, adım adım algoritma ve geliştirme sırası |
+
 | [docs/03-branch-strategy.md](docs/03-branch-strategy.md) | Dal adları, içerikleri ve birleştirme kuralları |
 
 
