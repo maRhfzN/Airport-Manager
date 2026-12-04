@@ -1,5 +1,6 @@
-###Airport_Manager
-##Proje Hakkında
+### Airport_Manager
+
+## Proje Hakkında
 Bu proje, başlangıçta TEKNOFEST Havaalanı Optimizasyon Yarışması kapsamında geliştirilmek üzere planlanmıştır. Ancak zaman içerisinde yarışmanın kapsamı dışına çıkarak daha geniş bir havaalanı yönetim ve optimizasyon projesine dönüştürülmesi hedeflenmiştir.
 
 Projenin temel amacı, TEKNOFEST Havaalanı Optimizasyon Yarışması'nın gereksinimlerini karşılayan bir algoritma geliştirmektir. Bununla birlikte proje, ek modüller ve geliştirmelerle hava, yer ve kontrol merkezlerini kapsayan daha kapsamlı bir yapıya dönüştürülecektir.
